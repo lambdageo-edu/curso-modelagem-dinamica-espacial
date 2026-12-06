@@ -291,7 +291,7 @@ cells.append(md("""| Campo | Pergunta que responde |
 | `artifacts` | Qual o hash de cada arquivo gerado? |
 | `metrics` | O que foi medido, quanto tempo levou cada passo e em que **ambiente**? |
 
-✏️ **Pergunta 5.** O campo `model_commit` diz `local-cli`. Por quê? O que mudaria se o executor viesse de um pacote instalado com versão (por exemplo, `disslucc==0.5.1`)?"""))
+✏️ **Pergunta 5.** O campo `model_commit` diz `local-cli`. Por quê? O que mudaria se o executor viesse de um pacote instalado com versão (por exemplo, `disslucc==0.6.0`)?"""))
 
 cells.append(md("""### O ambiente
 

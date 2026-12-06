@@ -33,7 +33,7 @@ jupyter lab
 | dissmodel-ca | 0.2.0 | GitHub, tag `v0.2.0` | 4 |
 | dissmodel-sysdyn | 0.2.0 | GitHub, tag `v0.2.0` | 5 |
 | dissmodel-abm | 0.2.0 | GitHub, tag `v0.2.0` (ainda não está no PyPI) | 7 |
-| disslucc | 0.5.1 | PyPI | 9 |
+| disslucc | 0.6.0 | PyPI | 9 |
 | disscube | 0.6.1 | PyPI | 10 |
 | statsmodels | 0.15.0 | PyPI | 11 |
 

@@ -35,7 +35,7 @@ No Colab, a célula abaixo instala o DisSModel e o DisSLUCC (cerca de 1 minuto).
 
 cells.append(code("""import sys
 if "google.colab" in sys.modules:
-    %pip install -q "dissmodel==0.7.0" "disslucc==0.5.1"
+    %pip install -q "dissmodel==0.7.0" "disslucc==0.6.0"
 
 import contextlib, copy, hashlib, io, time, urllib.request
 from pathlib import Path
@@ -311,7 +311,7 @@ pd.DataFrame(linhas_cal).set_index("caso")"""))
 
 cells.append(md("""✏️ **Pergunta 6.** Que valor de `min_change` deixa a **forma** da mudança (quantas células mudam, quanto muda a que mais muda) mais parecida com a observada? Com esse valor, o erro absoluto diminuiu? O que isso diz sobre calibrar a forma e acertar o lugar?
 
-O LuccME tem ainda dois parâmetros no potencial, `MinReg` e `MaxReg`, que descartam valores muito baixos da regressão ou reforçam os altos, com o mesmo propósito. O DisSLUCC 0.5.0 não os tem.
+O LuccME tem ainda dois parâmetros no potencial, `MinReg` e `MaxReg`, que descartam valores muito baixos da regressão ou reforçam os altos, com o mesmo propósito. Eles existem só nos potenciais com defasagem espacial (`CSpatialLagRegression` e a sua versão `Mix`), não na regressão linear simples que usamos aqui; no DisSLUCC são `min_reg` e `max_reg` de `SpatialLagRegressionSpec`.
 
 ## 8. Conferência do projeto
 
