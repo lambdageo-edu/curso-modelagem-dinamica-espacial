@@ -29,7 +29,7 @@ No Colab, a célula abaixo instala o DisSModel, o DisSLUCC e o `statsmodels` (ce
 
 cells.append(code("""import sys
 if "google.colab" in sys.modules:
-    %pip install -q "dissmodel==0.7.0" "disslucc==0.5.1" statsmodels
+    %pip install -q "dissmodel==0.7.0" "disslucc==0.6.0" statsmodels
 
 import contextlib, copy, hashlib, io, time, urllib.request
 from pathlib import Path
@@ -280,7 +280,7 @@ O **lugar** também mudou, e isso não vem da alocação: vem do potencial. A co
 
 ✏️ **Pergunta 3.** O seu projeto tem dados em frações (cobertura por célula) ou em classes (um mapa de uso)? Qual alocação combina com ele, e qual o tamanho de célula?
 
-Existe uma terceira alocação no DisSLUCC, a **contínua com saturação** (`AllocationClueLikeSaturation`, lab03 do LuccME): quando uma célula se aproxima do limite de uma classe, a mudança passa para as vizinhas. Não a usamos hoje.
+O DisSLUCC tem outras alocações, todas do LuccME e conferidas com ele no `disslucc-benchmark`. A **contínua com saturação** (`AllocationClueLikeSaturation`, lab03): quando uma célula se aproxima do limite de uma classe, a mudança passa para as vizinhas. A **ordenação simples** (`AllocationDSimpleOrdering`, labs 10 a 13): ordena as células pelo potencial e muda as primeiras até atender a demanda, sem laço de ajuste. E o CLUE-S com **ordenação por vizinhança** (`AllocationDClueSNeighOrdering`, labs 19 e 21). Não as usamos hoje.
 
 ## 4. Restrições: proteger uma faixa ao longo dos rios
 
