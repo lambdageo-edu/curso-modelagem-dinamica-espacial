@@ -79,7 +79,7 @@ A bibliografia está organizada por tema, na ordem em que os temas aparecem nos 
 
 Citados pela versão usada, como pede a prática de reprodutibilidade do encontro 4.
 
-- COSTA, S. S.; SANTOS JUNIOR, N. J.; SOUSA, F. M.; BEZERRA, D. S. *DisSModel: a Python framework for spatially explicit dynamic modeling*. Versão 0.6.6. Zenodo, 2026. DOI: 10.5281/zenodo.23246106.
+- COSTA, S. S.; SANTOS JUNIOR, N. J.; SOUSA, F. M.; BEZERRA, D. S. *DisSModel: a Python framework for spatially explicit dynamic modeling*. Versão 0.7.0. Zenodo, 2026. DOI: 10.5281/zenodo.24639023.
 - COSTA, S. S. et al. *dissmodel-ca*. Versão 0.2.0. Zenodo, 2026. DOI: 10.5281/zenodo.23593069.
 - COSTA, S. S. et al. *dissmodel-sysdyn*. Versão 0.2.0. Zenodo, 2026. DOI: 10.5281/zenodo.23592996.
 - COSTA, S. S. *dissmodel-abm*. Versão 0.2.0. Zenodo, 2026. DOI: 10.5281/zenodo.23593099.
