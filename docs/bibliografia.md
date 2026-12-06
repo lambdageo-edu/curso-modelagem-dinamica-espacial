@@ -84,7 +84,7 @@ Citados pela versão usada, como pede a prática de reprodutibilidade do encontr
 - COSTA, S. S. et al. *dissmodel-sysdyn*. Versão 0.2.0. Zenodo, 2026. DOI: 10.5281/zenodo.23592996.
 - COSTA, S. S. *dissmodel-abm*. Versão 0.2.0. Zenodo, 2026. DOI: 10.5281/zenodo.23593099.
 - COSTA, S. S. *DisSCube*. Versão 0.6.0. Zenodo, 2026. DOI: 10.5281/zenodo.23365403.
-- COSTA, S. S. *DisSLUCC*. Versão 0.5.0. Zenodo, 2026. DOI: 10.5281/zenodo.23219338.
+- COSTA, S. S. *DisSLUCC: Land Use and Cover Change Modeling on top of DisSModel*. Versão 0.6.0. Zenodo, 2026. DOI: 10.5281/zenodo.24889365.
 - COSTA, S. S. *terrame-goldens*. Versão 0.1.0. Zenodo, 2026. DOI: 10.5281/zenodo.23592970. Saídas de referência do TerraME (encontros 5 a 7).
 - COSTA, S. S. *LuccME goldens*. Versão 1.1.0. Zenodo, 2026. DOI: 10.5281/zenodo.23161342. Dados e saídas de referência do LuccME (encontros 9, 11 a 13).
 - COSTA, S. S. *DisSCube benchmark*. Versão 1.1.0. Zenodo, 2026. DOI: 10.5281/zenodo.23366475. Arquivo TOML e comparação com o TerraME (encontro 10).
