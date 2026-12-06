@@ -80,7 +80,7 @@ Comparar só o resultado final esconde onde está a diferença. A verificação 
 | --- | --- | --- |
 | Referência | as saídas do TerraME e do LuccME podem ser geradas de novo? | [`terrame-docker`](https://github.com/LambdaGeo/terrame-docker) 0.4.2 (imagem fixada) e [`luccme-goldens`](https://github.com/LambdaGeo/luccme-goldens) 1.1.0 (saídas com hash) |
 | Componente espacial | o DisSCube calcula as mesmas variáveis que o `fill` do TerraME? | [`disscube-benchmark`](https://github.com/LambdaGeo/disscube-benchmark) 1.1.0 (encontro 10) |
-| Componente dinâmico | o DisSLUCC reproduz os labs do LuccME, ano a ano? | [`disslucc-benchmark`](https://github.com/LambdaGeo/disslucc-benchmark) 0.2.2 (encontros 9 e 11) |
+| Componente dinâmico | o DisSLUCC reproduz os labs do LuccME, ano a ano? | [`disslucc-benchmark`](https://github.com/LambdaGeo/disslucc-benchmark) 0.3.0 (encontros 9 e 11) |
 | Cadeia inteira | a cadeia, das fontes aos mapas, cumpre critérios fixados antes? | `open-lucc-workflow` |
 
 Os modelos dos encontros 5 a 7 seguem a mesma ideia com o [`terrame-goldens`](https://github.com/LambdaGeo/terrame-goldens) 0.1.0. Uma diferença encontrada numa camada tem de ter uma causa conhecida. O encontro 9 mostra uma: uma correção de célula que o LuccME nunca executa, por um erro de digitação. Se a causa não é conhecida, a diferença é um problema em aberto, e não um arredondamento.
@@ -164,5 +164,5 @@ Estas referências estão também na [bibliografia](../bibliografia.md).
 - COSTA, S. S. *terrame-docker*. Versão 0.4.2. Zenodo, 2026. DOI: 10.5281/zenodo.23160784.
 - COSTA, S. S. *LuccME goldens*. Versão 1.1.0. Zenodo, 2026. DOI: 10.5281/zenodo.23161342.
 - COSTA, S. S. *DisSCube benchmark*. Versão 1.1.0. Zenodo, 2026. DOI: 10.5281/zenodo.23366475.
-- COSTA, S. S. *DisSLUCC benchmark*. Versão 0.2.2. Zenodo, 2026. DOI: 10.5281/zenodo.23224097.
+- COSTA, S. S. *disslucc-benchmark: reproducible validation of disslucc against the LuccME 3.1 labs*. Versão 0.3.0. Zenodo, 2026. DOI: 10.5281/zenodo.24890370.
 - COSTA, S. S. *terrame-goldens*. Versão 0.1.0. Zenodo, 2026. DOI: 10.5281/zenodo.23592970.
