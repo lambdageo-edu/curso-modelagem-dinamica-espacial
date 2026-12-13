@@ -15,8 +15,8 @@ Cada encontro tem um material: notas de aula (encontros 1 e 8), um notebook (enc
 | 9 | Um modelo LUCC com o DisSLUCC: verificação e cenários | [Notebook](../notebooks/encontro09_disslucc.ipynb) | Livro, caps. 26 e 30; Verburg et al. (1999); Aguiar et al. (2012) |
 | 10 | Dados para o modelo: do mapa à grade com o DisSCube | [Notebook](../notebooks/encontro10_disscube.ipynb) | Livro, cap. 28; documentação do DisSCube e do plugin para QGIS; Ferreira et al. (2020) |
 | 11 | Potencial por regressão; alocação contínua e discreta; restrições | [Notebook](../notebooks/encontro11_potencial_alocacao.ipynb) | Verburg et al. (2002); Overmars, Verburg e Veldkamp (2007); livro, caps. 13 e 26 |
-| 12 | Incerteza e sensibilidade; conferência dos projetos | [Notebook](../notebooks/encontro12_incerteza_sensibilidade.ipynb) | Livro, cap. 32; Saltelli et al. (2008), cap. 1 |
-| 13 | Validação contra o mapa observado; oficina de projeto | [Notebook](../notebooks/encontro13_validacao.ipynb) | Pontius et al. (2008); Pontius e Millones (2011); Pontius, Huffaker e Denman (2004) |
+| 12 | Incerteza e sensibilidade; conferência dos projetos | [Notebook](../notebooks/encontro12_incerteza_sensibilidade.ipynb) | Livro, [cap. 32](https://lambdageo.github.io/geospatial-modeling-python/part7/ch32_ensemble/#uncertainty-in-a-land-change-model) (seção sobre incerteza num modelo de mudança da terra); Saltelli et al. (2008), cap. 1 |
+| 13 | Validação contra o mapa observado; oficina de projeto | [Notebook](../notebooks/encontro13_validacao.ipynb) | Livro, [cap. 26b](https://lambdageo.github.io/geospatial-modeling-python/part5/ch26b_validation/); Pontius et al. (2008); Pontius e Millones (2011); Pontius, Huffaker e Denman (2004) |
 | 14 e 15 | Seminários dos projetos e fechamento | [Avaliação e projeto](../avaliacao.md#seminario) | — |
 
 "Livro" é o *Geospatial Modeling with Python* (Volume I até o cap. 20; Volume II do cap. 21 em diante).

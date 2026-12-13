@@ -23,6 +23,8 @@ A primeira parte é uma demonstração, com o lab15 (o assentamento PA Moju, ao 
 4. a mesma comparação em resoluções mais grossas;
 5. as funções para o seu projeto.
 
+O mesmo roteiro, em inglês e com o código completo, está no [capítulo 26b do livro](https://lambdageo.github.io/geospatial-modeling-python/part5/ch26b_validation/), que valida também o lab01 do Acre, com alocação contínua, e mostra como separar o período de calibração do de validação.
+
 ✏️ = responda."""))
 
 cells.append(md("""## 0. Preparação

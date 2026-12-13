@@ -27,6 +27,8 @@ O que vamos fazer:
 
 Usamos o lab15 do encontro 11 (o assentamento PA Moju, alocação discreta), que roda em décimos de segundo.
 
+A mesma análise, em inglês e com o código completo, está na seção [*Uncertainty in a Land Change Model*](https://lambdageo.github.io/geospatial-modeling-python/part7/ch32_ensemble/#uncertainty-in-a-land-change-model) do capítulo 32 do livro, que roda 100 rodadas com coeficientes sorteados e compara o mapa de concordância com o desmatamento observado em 2004.
+
 🔧 = troque um valor e rode de novo; ✏️ = responda."""))
 
 cells.append(md("""## 0. Preparação
